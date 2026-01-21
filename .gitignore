@@ -1,0 +1,39 @@
+# Xcode
+#
+# gitignore contributors: many; see http://stackoverflow.com/questions/2743851/gitignore-for-xcode-projects-and-workspaces
+
+## Build results
+build/
+DerivedData/
+
+## User-specific files
+*.xcuserdatad
+xcuserdata/
+
+## Scheme settings
+!default.xcscheme
+
+## Various settings
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+
+## Swift Package Manager
+.build/
+.swiftpm/
+
+## Dependency managers
+# CocoaPods
+# Pods/
+# Carthage
+# Carthage/Build/
+
+## System files
+.DS_Store
+
+## Others
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
